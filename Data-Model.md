@@ -1,5 +1,4 @@
 ## goals
-Fields:
 - title
 - description
 - type (binary, number, percent)
